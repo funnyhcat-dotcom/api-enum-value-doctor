@@ -1,0 +1,21 @@
+{
+  "name": "api-enum-value-doctor",
+  "version": "0.1.0",
+  "description": "CLI checker for API enum value documentation quality.",
+  "type": "module",
+  "bin": {
+    "api-enum-value-doctor": "bin/api-enum-value-doctor.js"
+  },
+  "scripts": {
+    "check": "node --test && node bin/api-enum-value-doctor.js examples/good.md --min-score 90 && node bin/api-enum-value-doctor.js examples/bad.md --min-score 90 --expect-fail",
+    "test": "node --test"
+  },
+  "keywords": ["api", "enum", "openapi", "sdk", "developer-experience", "documentation", "cli"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "files": ["bin/", "src/", "examples/", "docs/", "assets/", "README.md", "LICENSE", "CHANGELOG.md"],
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/api-enum-value-doctor.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/api-enum-value-doctor/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/api-enum-value-doctor#readme"
+}
